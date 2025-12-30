@@ -33,7 +33,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  color: white;
+  color: blanchedalmond;
   font-weight: bold;
   border-radius: 8px;
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
@@ -42,12 +42,12 @@ body {
 /* Individual areas */
 .header {
   grid-area: header;
-  background: linear-gradient(to right, #6c5ce7, #a29bfe);
+  background: linear-gradient(to right, #6a60b4, #b7b5cf);
 }
 
 .sidebar {
   grid-area: sidebar;
-  background: linear-gradient(to bottom, #1abc9c, #16a085);
+  background: linear-gradient(to bottom, #1abc9c, #348f7d);
 }
 
 .content1 {
@@ -67,5 +67,5 @@ body {
 
 .footer {
   grid-area: footer;
-  background: linear-gradient(to right, #6c5ce7, #a29bfe);
+  background: linear-gradient(to right, #8e86cd, #c6c4de);
 }
